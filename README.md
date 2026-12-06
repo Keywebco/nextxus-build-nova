@@ -2,7 +2,7 @@
 
 We build Nova AI systems. Every Nova build runs on a two-layer architecture: a silent technical layer (Nova) that does the work — self-checking and self-repairing — and a voiced persona (Nova AI) that speaks to humans. For anyone who wants an AI system that keeps itself running.
 
-**Live:** https://keywebco.github.io/nextxus-build-nova/
+**Live:** https://next-xus.net/nextxus-build-nova/
 
 ## The two-layer architecture
 
@@ -20,4 +20,4 @@ The same pattern runs inside the Federation: Agent Zero is the silent middleware
 
 **Start a build:** email keywebco@gmail.com.
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
